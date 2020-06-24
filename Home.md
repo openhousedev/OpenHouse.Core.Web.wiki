@@ -1,0 +1,14 @@
+# OpenHouse.Web.Core
+OpenHouse HMS Core Module
+
+OpenHouse Core is an core modeule open source social housing management system released under the [Apache 2.0 License](https://www.apache.org/licenses/LICENSE-2.0).
+
+OpenHouse is built on the ASP.Net Core platform with a MySQL back end.
+
+## Documentation
+
+Installation Documentation
+
+Developer Guidelines
+
+Re-usable Components
