@@ -4,8 +4,8 @@ A number of re-usable components are available in OpenHouse Core:
 ### Description
 The property picker component allows for any field within the application to search all properties available in the system using the property picker modal popup:
 
-![Property Picker Input](https://ibb.co/16Qp4d3)
-![Property Picker Search](https://ibb.co/fkk48M0)
+![Property Picker Input](https://i.ibb.co/74CT0RH/Property-Picker2.png)
+![Property Picker Search](https://i.ibb.co/x11Jmh5/Property-Picket.png)
 
 ### Usage
 **Pre-requisites**
