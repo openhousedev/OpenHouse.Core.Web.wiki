@@ -15,12 +15,12 @@ The PropertyPicker View Component must be imported into the required view cshtml
 
 **Input**
 To create an instance of the property picker, use the below syntax:
-`<div class="form-row">
-                <div class="form-group col-md-2">
-                    <input type="text" readonly="readonly" asp-for="propertyId" id="selectedPropertyId" class="form-control" />
-                </div>
-                <div class="form-group col-md-8">
-                    <div class="input-group">
+`<div class="form-row">\
+                <div class="form-group col-md-2">\
+                    <input type="text" readonly="readonly" asp-for="propertyId" id="selectedPropertyId" class="form-control" />\
+                </div>\
+                <div class="form-group col-md-8">\
+                    <div class="input-group">\
                         @*Property Search input*@
                         <input type="text" readonly="readonly" class="form-control" id="selectedPropertyDisplay" />
                         <div class="input-group-append">
