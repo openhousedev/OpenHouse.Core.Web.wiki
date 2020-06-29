@@ -11,4 +11,4 @@ Installation Documentation
 
 Developer Guidelines
 
-Re-usable Components
+[Re-usable Components](https://github.com/openhousedev/OpenHouse.Core.Web/wiki/Components)
