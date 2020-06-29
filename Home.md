@@ -7,7 +7,7 @@ OpenHouse is built on the ASP.Net Core platform with a MySQL back end.
 
 ## Documentation
 
-Installation Documentation
+[Installation Documentation](https://github.com/openhousedev/OpenHouse.Core.Web/wiki/Installation-Documentation)
 
 Developer Guidelines
 
