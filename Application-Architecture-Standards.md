@@ -1,10 +1,10 @@
-## System Architecture
+## System Architecture  
 
 ![System Architecture](https://i.ibb.co/QdwRjdz/architecture.png)
 
 Architecturally, the application consists of two backend databases running on the MariaDB platform. All data surrounding user account access and authentication will be stored in a separate database. All application and housing related data is stored in a further database.
 
-## Code Architecture
+## Code Architecture  
 
 ![Application Archtecture](https://i.ibb.co/PQbGmXg/code-architecture.png)  
 
