@@ -5,6 +5,19 @@ A number of coding standards have been outlined in the documentation below:
 
 ## Coding Standards
 
+### Documentation Guidelines
+
+All code should be copiously commented with all relevant information.  
+
+Any service layer methods as identified in the [Application Architecture](#test) should be documented using [XML notation](https://docs.microsoft.com/en-us/dotnet/csharp/codedoc):
+
+```c#
+/// <summary>
+/// Create action in model
+/// </summary>
+/// <param name="action">Action object</param>
+/// <returns>Newly created action ID</returns>
+```
 
 ## API Standards
 
