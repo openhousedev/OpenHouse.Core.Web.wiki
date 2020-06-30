@@ -1,3 +1,5 @@
+![Logo](https://i.ibb.co/JxnGBqb/logosmall.png)
+
 ## Documentation
 
 [Installation Documentation](https://github.com/openhousedev/OpenHouse.Core.Web/wiki/Installation-Documentation)
