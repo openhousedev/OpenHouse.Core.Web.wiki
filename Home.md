@@ -1,5 +1,5 @@
 # OpenHouse.Web.Core    
-![Logo](https://i.ibb.co/JxnGBqb/logosmall.png)  
+
 OpenHouse HMS Core Module
 
 OpenHouse Core is an core modeule open source social housing management system released under the [Apache 2.0 License](https://www.apache.org/licenses/LICENSE-2.0).
