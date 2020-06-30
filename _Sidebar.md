@@ -9,3 +9,5 @@
 [Re-usable Components](https://github.com/openhousedev/OpenHouse.Core.Web/wiki/Components)
 
 ## License
+
+Released under the [Apache 2.0 License](https://www.apache.org/licenses/LICENSE-2.0).
