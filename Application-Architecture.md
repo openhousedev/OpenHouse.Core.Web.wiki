@@ -4,4 +4,6 @@
 
 ## Code Architecture
 
-![Code Architecture](https://i.ibb.co/VmhYjnT/code-architecture.png)
+![Application Archtecture](https://i.ibb.co/VmhYjnT/code-architecture.png)
+
+The above application architecture should be adhered to for the OpenHouse.Core.Web module
