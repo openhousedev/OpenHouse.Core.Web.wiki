@@ -9,7 +9,9 @@ A number of coding standards have been outlined in the documentation below:
 
 All code should be copiously commented with all relevant information.  
 
-Any service layer methods as identified in the [Application Architecture](#test) should be documented using [XML notation](https://docs.microsoft.com/en-us/dotnet/csharp/codedoc):
+All code changes submitted should adhere to the guidlines as show in the [Application Architecture](https://github.com/openhousedev/OpenHouse.Core.Web/wiki/Application-Architecture) 
+
+All business logic methods should be documented using [XML notation](https://docs.microsoft.com/en-us/dotnet/csharp/codedoc):
 
 ```c#
 /// <summary>
