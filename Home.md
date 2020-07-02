@@ -11,7 +11,7 @@ OpenHouse is built on the ASP.Net Core platform with a MariaDB back end for furt
 
 [Installation Documentation](https://github.com/openhousedev/OpenHouse.Core.Web/wiki/Installation-Documentation)
 
-[Application Architecture](https://github.com/openhousedev/OpenHouse.Core.Web/wiki/Application-Architecture)
+[Application Architecture](https://github.com/openhousedev/OpenHouse.Core.Web/wiki/Application-Architecture-Standards)
 
 [Coding Standards](https://github.com/openhousedev/OpenHouse.Core.Web/wiki/Coding-Standards)
 
