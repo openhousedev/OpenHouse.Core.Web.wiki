@@ -4,7 +4,7 @@
 
 [Installation Documentation](https://github.com/openhousedev/OpenHouse.Core.Web/wiki/Installation-Documentation)
 
-[Application Architecture](https://github.com/openhousedev/OpenHouse.Core.Web/wiki/Application-Architecture)
+[Application Architecture Standards](https://github.com/openhousedev/OpenHouse.Core.Web/wiki/Application-Architecture)
 
 [Coding Standards](https://github.com/openhousedev/OpenHouse.Core.Web/wiki/Coding-Standards)
 
