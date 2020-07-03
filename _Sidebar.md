@@ -2,6 +2,8 @@
 
 ## Documentation
 
+[Wiki Home](https://github.com/openhousedev/OpenHouse.Core.Web/wiki)
+
 [Installation Documentation](https://github.com/openhousedev/OpenHouse.Core.Web/wiki/Installation-Documentation)
 
 [Application Architecture Standards](https://github.com/openhousedev/OpenHouse.Core.Web/wiki/Application-Architecture-Standards)
